@@ -52,8 +52,8 @@
 | 1 | Python Fundamentals (loops, recursion, OOP, file handling) | Completed ✅ |
 | 2 | DSA in Python | 🔄 In Progress |
 | 3 | HTML | Completed ✅ |
-| 4 | CSS  | 🔄 In Progress |
-| 5 | JavaScript Fundamentals | 🔄 In Progress |
+| 4 | CSS  | Completed ✅ |
+| 5 | JavaScript Fundamentals | Completed ✅ |
 | 6 | Figma (UI/UX basics) | Completed ✅ |
 | 7 | Git & GitHub Workflow | Completed ✅ |
 | 8 | Backend Development (Node.js / APIs) | ⏳ Upcoming |
