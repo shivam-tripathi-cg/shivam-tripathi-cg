@@ -54,11 +54,12 @@
 | 3 | HTML | Completed ✅ |
 | 4 | CSS  | Completed ✅ |
 | 5 | JavaScript Fundamentals | Completed ✅ |
-| 6 | Figma (UI/UX basics) | Completed ✅ |
-| 7 | Git & GitHub Workflow | Completed ✅ |
-| 8 | Backend Development (Node.js / APIs) | ⏳ Upcoming |
-| 9 | Full Stack Projects | ⏳ Upcoming |
-| 10 | Advanced AI/ML Specialization | ⏳ Upcoming (basics first) |
+| 6 | JS DOM | 🔄 In Progress |
+| 7 | Figma (UI/UX basics) | Completed ✅ |
+| 8 | Git & GitHub Workflow | Completed ✅ |
+| 9 | Backend Development (Node.js / APIs) | ⏳ Upcoming |
+| 10 | Full Stack Projects | ⏳ Upcoming |
+| 11 | Advanced AI/ML Specialization | ⏳ Upcoming (basics first) |
 
 <br/>
 
